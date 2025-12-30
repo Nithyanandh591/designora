@@ -1,0 +1,171 @@
+<!--
+  index.html
+  Designora Studio – Portfolio Website
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Designora Studio – Graphic Design Agency</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header__container">
+    <div class="logo">
+      <span class="logo__accent">D</span>esignora<span class="logo__dot">.</span>
+    </div>
+    <nav>
+      <ul class="nav__list">
+        <li><a href="#hero" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <div class="container hero__container">
+    <h1 class="hero__title">Designora Studio</h1>
+    <p class="hero__tagline">Crafting Visual Stories That Inspire</p>
+    <div class="hero__actions">
+      <a href="#portfolio" class="btn btn--primary">View Portfolio</a>
+      <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- About Section -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section__title">About <span>Us</span></h2>
+    <p class="center-text">
+      Designora Studio is a creative design agency focused on branding, UI/UX, and digital storytelling.
+      We craft unique visual experiences that resonate with audiences across digital and print platforms.
+    </p>
+    <div class="about__highlights">
+      <div class="highlight-card">
+        <h3>Our Mission</h3>
+        <p>To create impactful designs that communicate your brand story effectively.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Our Vision</h3>
+        <p>To be recognized as a leading creative agency for innovative visual storytelling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="section" id="services">
+  <div class="container">
+    <h2 class="section__title">Our <span>Services</span></h2>
+    <div class="services__grid">
+      <div class="service-card">
+        <h3>Brand Identity</h3>
+        <img src="assets/brand.webp" alt="Branding project">
+        <p>We build strong brand identities that leave a lasting impression.</p>
+      </div>
+      <div class="service-card">
+        <h3>Logo Design</h3>
+        <img src="assets/logo.webp" alt="Logo design">
+        <p>Creative, memorable logos that communicate your brand message.</p>
+      </div>
+      <div class="service-card">
+        <h3>UI / UX Design</h3>
+        <img src="assets/ui.webp" alt="UI/UX design">
+        <p>User-friendly designs for websites and mobile applications.</p>
+      </div>
+      <div class="service-card">
+        <h3>Social Media Creatives</h3>
+        <img src="assets/social.avif" alt="Social media creatives">
+        <p>Engaging graphics for social media campaigns to boost interaction.</p>
+      </div>
+      <div class="service-card">
+        <h3>Print Design</h3>
+        <img src="assets/print.avif" alt="print design">
+        <p>Brochures, posters, business cards, and all print materials.</p>
+      </div>
+      <div class="service-card">
+        <h3>Motion Graphics</h3>
+        <img src="assets/motion.jpg" alt="Motion graphics">
+        <p>Animated visuals that communicate your ideas dynamically.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Portfolio Section -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <h2 class="section__title">Featured <span>Works</span></h2>
+    <div class="portfolio__grid">
+      <div class="portfolio-card">
+        <h4>Project 1</h4>
+        <img src="assets/brand.webp" alt="Branding project">
+        <p>Branding project for a tech startup.</p>
+      </div>
+      <div class="portfolio-card">
+        <h4>Project 2</h4>
+        <img src="assets/uiux_app.jpg" alt="UI/UX App Screenshot">
+        <p>UI/UX design for a mobile app.</p>
+      </div>
+      <div class="portfolio-card">
+        <h4>Project 3</h4>
+        <img src="assets/sm.jpg" alt="Project 3 Screenshot">
+        <p>Social media campaign for a retail brand.</p>
+      </div>
+      <div class="portfolio-card">
+        <h4>Project 4</h4>
+        <img src="assets/mg.jpg" alt="Project 4 Screenshot">
+        <p>Motion graphics animation for a promotional video.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="section__title">Contact <span>Us</span></h2>
+    <p class="center-text">Have a project in mind? Let’s collaborate and bring it to life!</p>
+    <form class="contact__form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btn btn--primary">Send Message</button>
+    </form>
+    <div class="contact__info">
+      <p>Email: info@designorastudio.com</p>
+      <p>Phone: +91 123 456 7890</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>© <span id="year"></span> Designora Studio</p>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
